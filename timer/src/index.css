@@ -1,0 +1,133 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  background-image: url('./componets/back.jpg');
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  background-size: cover;
+  background-repeat: no-repeat;
+  cursor: pointer;
+}
+
+h1 {
+  font-size: 2.25rem;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+  text-align: center;
+}
+
+.tittle {
+  margin-top: -5px;
+   margin-left: 50px;
+}
+
+.clock-container {
+  padding: 2.5rem 2rem;
+  border-radius: 30px;
+  text-align: center;
+  margin-top: -18px;
+  transform: scale(1);
+  width: 95%;
+  max-width: 350px;
+  backdrop-filter: blur(100px);
+  border: 1px dashed rgb(166, 1, 255);
+  animation: color 1s linear infinite;
+   transition:1s;
+}
+
+@keyframes color {
+  100% {
+    filter: hue-rotate(360deg);
+  }
+}
+
+.clock-container:hover {
+  box-shadow: 0 0 10px rgb(255, 255, 255);
+  transform: scale(0.9);
+  border: none;
+  transition:.7s;
+  background: transparent;
+  backdrop-filter: blur(0px);
+}
+
+.clock-container h1 {
+  font-size: 4rem;
+  color: #fff;
+  margin-top: -10px;
+}
+
+.section-title {
+  font-size: 1.125rem;
+  font-weight: 600;
+  margin: 1.25rem 0 0.625rem;
+  color: #f1f1f1;
+}
+
+button {
+  font-size: 1rem;
+  font-weight: 600;
+  padding: 0.75rem 1.5rem;
+  margin: 0.5rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  color: #fff;
+}
+
+.start-btn {
+  background: linear-gradient(to right, #00b09b, #96c93d);
+}
+
+.stop-btn {
+  background: linear-gradient(to right, #ff416c, #ff4b2b);
+}
+
+.reset-btn {
+  background: linear-gradient(to right, #1e3c72, #2a5298);
+}
+
+button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+}
+
+@media (max-width: 768px) {
+  h1 {
+    font-size: 1.75rem;
+  }
+
+  .clock-container h1 {
+    font-size: 3rem;
+  }
+
+  button {
+    font-size: 0.875rem;
+    padding: 0.625rem 1.25rem;
+  }
+}
+
+@media (max-width: 480px) {
+  h1 {
+    font-size: 1.5rem;
+  }
+  .clock-container{
+    width: 90%;
+  }
+  .clock-container h1 {
+    font-size: 2.25rem;
+  }
+
+  .section-title {
+    font-size: 1rem;
+  }
+
+  button {
+    font-size: 0.75rem;
+    padding: 0.5rem 1rem;
+  }
+}
